@@ -1,0 +1,8 @@
+genai-env
+.idea
+.terraform
+.terraform.lock.hcl
+terraform_deploy/secrets.auto.tfvars
+terraform_deploy/ec2/terraform.tfstate
+terraform_deploy/ec2/terraform.tfstate.backup
+terraform_deploy/ecr/terraform.tfstate
