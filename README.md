@@ -1,0 +1,2 @@
+# genai
+Hobby GenAI project
